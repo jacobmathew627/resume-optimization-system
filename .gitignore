@@ -1,1 +1,13 @@
 .qodo
+
+# Python runtime and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Local Streamlit credentials
+.streamlit/secrets.toml
